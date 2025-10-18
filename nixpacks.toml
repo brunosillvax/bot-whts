@@ -1,0 +1,17 @@
+[phases.setup]
+nixPkgs = ["go", "nodejs", "python3", "ffmpeg", "pkg-config", "alsa-lib"]
+
+[phases.install]
+cmds = [
+    "go mod download",
+    "cd nodejs && npm install",
+    "cd ../python && pip install -r requirements.txt"
+]
+
+[phases.build]
+cmds = [
+    "go build -o tomoribot-geminiai-version main.go"
+]
+
+[start]
+cmd = "./tomoribot-geminiai-version"

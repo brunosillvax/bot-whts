@@ -1,0 +1,70 @@
+# Binários
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bella-bot
+bot-whts
+
+# Arquivos de configuração local
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+
+# Cache e temporários
+.cache/
+temp/
+tmp/
+*.tmp
+
+# Banco de dados local
+*.db
+*.sqlite
+*.sqlite3
+db/
+
+# Assets temporários
+assets/temp/
+assets/cache/
+
+# Dados do WhatsApp
+data/
+sessions/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Go
+vendor/
+
+# Build
+build/
+dist/
